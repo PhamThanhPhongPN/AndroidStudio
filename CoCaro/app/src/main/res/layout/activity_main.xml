@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Row 1 -->
+        <TableRow android:gravity="center">
+            <Button
+                android:id="@+id/bt1"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:textSize="30sp"
+                android:onClick="btClick"
+                app:backgroundTint="#BCB9B9"/>
+
+            <Button
+                android:id="@+id/bt2"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:textSize="30sp"
+                android:onClick="btClick"
+                app:backgroundTint="#BCB9B9"/>
+
+            <Button
+                android:id="@+id/bt3"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:textSize="30sp"
+                android:onClick="btClick"
+                app:backgroundTint="#BCB9B9"/>
+        </TableRow>
+
+        <!-- Row 2 -->
+        <TableRow android:gravity="center">
+            <Button
+                android:id="@+id/bt4"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:textSize="30sp"
+                android:onClick="btClick"
+                app:backgroundTint="#BCB9B9"/>
+
+            <Button
+                android:id="@+id/bt5"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:textSize="30sp"
+                android:onClick="btClick"
+                app:backgroundTint="#BCB9B9"/>
+
+            <Button
+                android:id="@+id/bt6"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:textSize="30sp"
+                android:onClick="btClick"
+                app:backgroundTint="#BCB9B9"/>
+        </TableRow>
+
+        <!-- Row 3 -->
+        <TableRow android:gravity="center">
+            <Button
+                android:id="@+id/bt7"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:textSize="30sp"
+                android:onClick="btClick"
+                app:backgroundTint="#BCB9B9"/>
+
+            <Button
+                android:id="@+id/bt8"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:textSize="30sp"
+                android:onClick="btClick"
+                app:backgroundTint="#BCB9B9"/>
+
+            <Button
+                android:id="@+id/bt9"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:textSize="30sp"
+                android:onClick="btClick"
+                app:backgroundTint="#BCB9B9"/>
+        </TableRow>
+
+        <!-- Play Button -->
+        <TableRow android:gravity="center">
+            <Button
+                android:id="@+id/btPlayAgain"
+                android:text="Bắt đầu"
+                android:layout_marginTop="20dp"/>
+        </TableRow>
+
+        <!-- Result -->
+        <TableRow android:gravity="center">
+            <TextView
+                android:id="@+id/txtShowresult"
+                android:textSize="24sp"
+                android:visibility="invisible"
+                android:layout_marginTop="10dp"
+                android:text="Result"/>
+        </TableRow>
+
+    </TableLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
